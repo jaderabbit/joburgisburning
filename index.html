@@ -36,8 +36,8 @@ mark{background:linear-gradient(transparent 52%,var(--light) 52%);color:inherit;
 .standfirst{font-size:1.25rem;line-height:1.45;margin-top:1.5rem;max-width:36rem}
 
 .windows{margin-top:2.25rem}
-.windows .row{display:grid;grid-template-columns:repeat(19,1fr);gap:3px}
-.win{display:flex;flex-direction:column;gap:.3rem;align-items:center;font-family:var(--display);font-size:.6875rem;color:var(--soft);font-variant-numeric:tabular-nums}
+.windows .row{display:grid;grid-template-columns:repeat(24,1fr);gap:2px}
+.win{display:flex;flex-direction:column;gap:.3rem;align-items:center;font-family:var(--display);font-size:.625rem;color:var(--soft);font-variant-numeric:tabular-nums}
 .win i{display:block;width:100%;height:clamp(3rem,13vw,5.5rem);background:var(--out)}
 .caption{font-family:var(--display);font-size:.8125rem;color:var(--soft);margin-top:.75rem;line-height:1.45}
 .key{display:inline-block;width:.7em;height:.7em;margin-right:.3em;vertical-align:baseline}
@@ -120,7 +120,7 @@ footer{font-family:var(--display);font-size:.8125rem;color:var(--soft);padding-t
 <header class="wrap top">
 <a class="name" href="#top">joburgisburning</a>
 <nav aria-label="Sections">
-<a href="#current-outage">The current outage</a>
+<a href="#current-outage">The 17-day outage</a>
 <a href="#in-their-words">Residents</a>
 <a href="#long-term-cost">The long-term cost</a>
 <a href="#method">Method</a>
@@ -130,11 +130,11 @@ footer{font-family:var(--display);font-size:.8125rem;color:var(--soft);padding-t
 <main id="top">
 
 <div class="wrap hero">
-<h1><span>Our power went off on 8 November.</span><span>It came back 17 days later.</span><span>Then it went off again.</span></h1>
+<h1><span>Our power went off on 8 November.</span><span>It came back 17 days later.</span><span>Then it went off again. And again.</span></h1>
 <p class="standfirst">A model of what unplanned power outages cost The Exchange, Sontonga and New Braamfontein Lofts. We are about 600 residents in 330 households in the Braamfontein precinct, and we are paying City Power customers.</p>
 
 <div class="windows">
-<div class="row" role="img" aria-label="Nineteen days from 8 to 26 November 2026. Power is off from 05:10 on the 8th until 15:33 on the 25th, then off again from 01:24 until about 20:40 on the 26th.">
+<div class="row" role="img" aria-label="Twenty-four days from 8 November to 1 December 2026. Power is off from 05:10 on 8 November until 15:33 on the 25th, off again from 01:24 until about 20:40 on the 26th, on from the 27th to the 30th, and off again from 13:33 on 1 December.">
 <div class="win"><i style="background:linear-gradient(to right,var(--light) 21.5%,var(--out) 21.5%)"></i>8</div>
 <div class="win"><i></i>9</div>
 <div class="win"><i></i>10</div>
@@ -154,19 +154,24 @@ footer{font-family:var(--display);font-size:.8125rem;color:var(--soft);padding-t
 <div class="win"><i></i>24</div>
 <div class="win"><i style="background:linear-gradient(to right,var(--out) 64.8%,var(--light) 64.8%)"></i>25</div>
 <div class="win"><i style="background:linear-gradient(to right,var(--light) 5.8%,var(--out) 5.8%,var(--out) 86.1%,var(--light) 86.1%)"></i>26</div>
+<div class="win"><i style="background:var(--light)"></i>27</div>
+<div class="win"><i style="background:var(--light)"></i>28</div>
+<div class="win"><i style="background:var(--light)"></i>29</div>
+<div class="win"><i style="background:var(--light)"></i>30</div>
+<div class="win"><i style="background:linear-gradient(to right,var(--light) 56.5%,var(--out) 56.5%)"></i>1</div>
 </div>
-<p class="caption">November 2026. Each block is one day, read left to right. <span class="key off"></span>No power. <span class="key on"></span>Power on.</p>
+<p class="caption">8 November to 1 December 2026. Each block is one day, read left to right. <span class="key off"></span>No power. <span class="key on"></span>Power on.</p>
 </div>
 </div>
 
 <div class="wrap">
-<h2 class="part" id="current-outage">Part 1: The current outage</h2>
+<h2 class="part" id="current-outage">Part 1: The 17-day outage</h2>
 
 <section>
 <h2>17.4 days without power. This is diabolical.</h2>
 <div class="prose">
 <p>City Power's Mayfair substation caught fire in the early hours of 8 November. A second explosion the next evening, while technicians were restoring supply, knocked out the whole substation. By 12 November City Power reported the first phase of repairs 98% complete, and critical customers such as the SABC and Netcare Garden City Hospital were reconnected first. Our homes stayed without power for another 13 days.</p>
-<p>Our power went off on 8 November 2026 and came back on 25 November 2026. That is 418.4 hours, or <mark>17.4 days</mark>, without electricity. Less than ten hours later, on 26 November 2026, it went off again and stayed off for another 19.3 hours.</p>
+<p>Our power went off on 8 November 2026 and came back on 25 November 2026. That is 418.4 hours, or <mark>17.4 days</mark>, without electricity. Less than ten hours later, on 26 November 2026, it went off again and stayed off for another 19.3 hours. Five days after that, on 1 December 2026, it went off again and was still off when this was written.</p>
 </div>
 </section>
 
@@ -205,6 +210,7 @@ footer{font-family:var(--display);font-size:.8125rem;color:var(--soft);padding-t
 <li><span class="when">25 November</span><span>Power is fully restored at 15:33. <span class="src">Source: residents' group</span></span></li>
 <li><span class="when">26 November</span><span>Power goes off again at 01:24, less than ten hours later. <span class="src">Source: residents' group</span></span></li>
 <li><span class="when">26 November</span><span>Power comes back at about 20:40, after another 19 hours without it. <span class="src">Source: residents</span></span></li>
+<li><span class="when">1 December</span><span>Power goes off again. The first City Power call is logged at 13:33, reference CP3587100. <span class="src">Source: residents' group</span></span></li>
 </ol>
 </section>
 
@@ -344,7 +350,7 @@ footer{font-family:var(--display);font-size:.8125rem;color:var(--soft);padding-t
 </tbody>
 </table>
 </div>
-<p class="small">2026 is not over yet.</p>
+<p class="small">2026 is not over yet, and its figures leave out the outage that began on 1 December.</p>
 </div>
 </section>
 
@@ -400,7 +406,7 @@ footer{font-family:var(--display);font-size:.8125rem;color:var(--soft);padding-t
 </div>
 </section>
 
-<footer>Figures as at 26 November 2026. Prepared by the residents and trustees of The Exchange, Sontonga and New Braamfontein Lofts.</footer>
+<footer>Figures as at 1 December 2026. Prepared by the residents and trustees of The Exchange, Sontonga and New Braamfontein Lofts.</footer>
 </div>
 
 </main>
